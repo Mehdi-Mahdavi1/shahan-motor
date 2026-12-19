@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-white font-sans text-ink antialiased; }
+  :focus-visible { outline: 3px solid #C98E10; outline-offset: 3px; }
+  summary::-webkit-details-marker { display: none; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+}
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-[1240px] px-4 md:px-6; }
+  .sec { @apply py-10 md:py-16; }
+  /* flat buttons: solid gold, small radius, press feedback only */
+  .btn { @apply inline-flex min-h-12 items-center justify-center rounded-md bg-gold px-6 text-[15px] font-semibold text-[#1A1200] transition-[background-color,transform] duration-150 ease-out hover:bg-gold-d active:scale-[0.98]; }
+  .btn-line { @apply inline-flex min-h-12 items-center justify-center rounded-md border border-current px-6 text-[15px] font-semibold transition-[background-color,color,transform] duration-150 ease-out hover:border-navy hover:bg-navy hover:text-white active:scale-[0.98]; }
+  .btn-line-d { @apply btn-line text-white hover:border-white hover:bg-white hover:text-navy; }
+  .lk { @apply font-semibold underline decoration-1 underline-offset-[5px] transition-colors hover:text-gold-d; }
+  .card { @apply rounded-lg border border-line bg-white transition-colors hover:border-navy; }
+  .field { @apply min-h-12 w-full rounded-md border border-[#BFC3CC] bg-white px-3 text-base text-ink; }
+  .prose-fa p { @apply mb-4 text-[15px] leading-[2.1] text-[#3A4358] md:text-base; }
+  /* aliases used by the admin panel */
+  .btn-gold { @apply btn; }
+  .btn-outline { @apply btn-line text-navy; }
+  .btn-outline-gold { @apply btn-line text-gold-l; }
+}
