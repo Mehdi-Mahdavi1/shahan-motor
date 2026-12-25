@@ -33,17 +33,18 @@ export default function Home() {
           <div className="absolute inset-y-0 left-0 bg-gold" style={{ width: 'calc(54% + 26px)', ...wedge }} />
           <div className="absolute inset-y-0 left-0 w-[54%]" style={wedge}><Image src="/images/hero.png" alt="" fill priority sizes="55vw" className="object-cover [object-position:40%_50%]" /></div>
         </div>
-        <div className="container-x relative flex flex-col gap-3.5 pb-8 pt-5 lg:h-[520px] lg:justify-center lg:gap-5 lg:py-0">
-          <div className="flex flex-col gap-3.5 lg:w-[470px] lg:gap-5">
-            <p className="text-[13px] font-medium text-gold-l lg:text-sm">فروشگاه پمپ شناور و سیم‌پیچی</p>
-            <h1 id="h1" className="text-[30px] font-bold leading-[1.6] text-white lg:text-[44px] lg:leading-[1.55]">پمپ شناور خانگی، کشاورزی، صنعتی و فاضلابی</h1>
-            <p className="text-[15px] leading-[2.1] text-[#C9CFDC] lg:text-[17px]">با گارانتی اصالت کالا و ارسال به سراسر کشور. اگر پمپ‌تان خراب شده، سیم‌پیچی هم انجام می‌دهیم.</p>
-            <div className="mt-1 flex flex-col gap-3 lg:flex-row"><Link href="/products" className="btn">مشاهده محصولات</Link><Link href="/services/winding" className="btn-line-d">سیم‌پیچی پمپ</Link></div>
+        <div className="container-x relative flex flex-col pb-7 pt-5 lg:h-[520px] lg:justify-center lg:gap-5 lg:py-0">
+          <div className="flex flex-col gap-2.5 lg:w-[470px] lg:gap-5">
+            <p className="hidden text-sm font-medium text-gold-l lg:block">فروشگاه پمپ شناور و سیم‌پیچی</p>
+            <h1 id="h1" className="text-2xl font-bold leading-[1.7] text-white lg:text-[44px] lg:leading-[1.55]">پمپ شناور خانگی، کشاورزی، صنعتی و فاضلابی</h1>
+            <p className="text-sm leading-8 text-[#C9CFDC] lg:hidden">گارانتی اصالت کالا · ارسال به سراسر کشور</p>
+            <p className="hidden text-[17px] leading-[2.1] text-[#C9CFDC] lg:block">با گارانتی اصالت کالا و ارسال به سراسر کشور. اگر پمپ‌تان خراب شده، سیم‌پیچی هم انجام می‌دهیم.</p>
+            <div className="mt-3 flex flex-col items-stretch gap-1 lg:mt-1 lg:flex-row lg:gap-3"><Link href="/products" className="btn">مشاهده محصولات</Link><Link href="/services/winding" className="btn-line-d max-lg:!min-h-11 max-lg:!border-0 max-lg:underline max-lg:decoration-1 max-lg:underline-offset-[5px] max-lg:hover:!bg-transparent max-lg:hover:!text-gold-l">سیم‌پیچی پمپ</Link></div>
           </div>
         </div>
       </section>
 
-      <section aria-label="انتخاب پمپ" className="border-b border-line bg-soft">
+      <section aria-label="انتخاب پمپ" className="hidden border-b border-line bg-soft lg:block">
         <form action="/products" className="container-x flex flex-col gap-3 py-5 lg:flex-row lg:items-end lg:gap-4">
           <strong className="text-[17px] font-bold lg:w-[190px] lg:shrink-0 lg:self-center lg:text-base lg:leading-8">پمپ مناسب چاه خود را پیدا کنید</strong>
           <Sel id="use" label="کاربرد" opts={['انتخاب کنید', 'آب‌رسانی خانگی', 'کشاورزی و آبیاری', 'صنعتی', 'فاضلاب و کف‌کش']} />
